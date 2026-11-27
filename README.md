@@ -43,8 +43,8 @@ This project is the final project for the IBM course **Build & Deploy AI Applica
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/lama-alh/oaqjp-final-project-emb-ai.git
-   cd oaqjp-final-project-emb-ai
+   git clone https://github.com/lama-alh/emotion-detection-app.git
+   cd emotion-detection-app
    ```
 2. Install the dependencies:
    ```bash
