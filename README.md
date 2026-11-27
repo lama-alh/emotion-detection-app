@@ -58,22 +58,20 @@ This project is the final project for the IBM course **Build & Deploy AI Applica
 
 > **Note:** The app calls the Watson NLP endpoint provided in the IBM Skills Network lab environment, so the analysis works when the app runs inside that environment.
 
-## Example
+## Demo
+
+![Emotion Detection app screenshot](screenshot.png)
 
 **Input:**
 ```
-I am so happy I am doing this.
+I think I am having fun
 ```
 
-**Output format** (each score is a value between 0 and 1):
+**Output:**
 ```
-For the given statement, the system response is 'anger': <score>, 'disgust': <score>,
-'fear': <score>, 'joy': <score> and 'sadness': <score>. The dominant emotion is joy.
+For the given statement, the system response is 'anger': 0.029103195, 'disgust': 0.0067921067,
+'fear': 0.027528232, 'joy': 0.876574 and 'sadness': 0.06151191. The dominant emotion is joy.
 ```
-
-<!-- Add a screenshot of the running app here:
-![App screenshot](screenshot.png)
--->
 
 ## Running the Tests
 
